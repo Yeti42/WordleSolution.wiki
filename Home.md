@@ -9,7 +9,7 @@ ul, #myUL {
 
 #myUL {
   margin: 0;
-  padding: 0;
+  padding: 20;
 }
 
 .caret {
@@ -7524,4 +7524,4 @@ ul, #myUL {
             <li><span class="caret">&#x1f7e9;&#x1f7e9;&#x2b1b;&#x1f7e9;&#x2b1b; = runny</span></li>
           </ul>
         </li>
-        <li><span class="caret">&#x2b1b;&#x2b1b
+        <li><span class="caret">&#x2b1b;&#x2b1
